@@ -1,0 +1,27 @@
+/* 设计令牌（前端风格.md §3.1）。唯一权威视觉标准，组件样式只引用这些变量。 */
+:root {
+  --color-parchment: #e8dcc3;
+  --color-parchment-dark: #dcc9a3;
+  --color-leather: #6b4226;
+  --color-leather-dark: #4a2e1a;
+  --color-dust-gold: #c9a66b;
+  --color-ink: #2b211a;
+  --color-seal-red: #8b3a2f;
+
+  --space-1: 8px;
+  --space-2: 16px;
+  --space-3: 24px;
+  --space-4: 32px;
+  --space-5: 40px;
+
+  --radius-sm: 4px;
+  --radius-md: 6px;
+
+  --shadow-none: none;
+
+  /* One shared scale keeps the whole game UI readable on desktop displays. */
+  --text-sm: 0.875rem;
+  --text-md: 1rem;
+  --text-lg: 1.125rem;
+  --control-height: 48px;
+}

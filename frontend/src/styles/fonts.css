@@ -1,0 +1,47 @@
+/*
+ * 自托管西文字体（前端风格.md §3.2.1）。
+ * 均为 Google Fonts 的 OFL 授权字体，本地重新打包为拉丁字符子集，
+ * 不引入任何第三方 CDN。中文正文不引入 Web 字体，直接用系统衬线栈。
+ */
+
+@font-face {
+  font-family: "Rye";
+  src: url("/fonts/rye.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "IM Fell English";
+  src: url("/fonts/imfell.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* 数值字形跳变很显眼，用 block 而不是 swap（前端风格.md §3.2.1） */
+@font-face {
+  font-family: "Special Elite";
+  src: url("/fonts/special-elite.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: block;
+  unicode-range: U+0020-007E;
+}
+
+:root {
+  --font-display: "Rye", Georgia, "Songti SC", SimSun, serif;
+  --font-body: "IM Fell English", Georgia, "Noto Serif SC", "Source Han Serif SC", "Songti SC",
+    SimSun, serif;
+  --font-numeric: "Special Elite", "Courier New", Consolas, monospace;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-numeric {
+  font-family: var(--font-numeric);
+  font-variant-numeric: tabular-nums;
+}

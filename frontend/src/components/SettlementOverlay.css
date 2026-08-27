@@ -1,0 +1,174 @@
+.settlement-backdrop {
+  background: rgba(43, 33, 26, 0.6);
+  z-index: 40;
+}
+
+.settlement-card {
+  max-width: 640px;
+  width: 100%;
+  max-height: 88vh;
+  overflow-y: auto;
+  padding: var(--space-3);
+  background: var(--color-parchment);
+  position: relative;
+  animation: overlay-fade-in 0.2s ease-out;
+}
+
+.settlement-card__countdown {
+  position: absolute;
+  top: var(--space-2);
+  right: var(--space-2);
+  font-size: 0.9rem;
+  color: var(--color-leather);
+}
+
+.settlement-card__title {
+  text-align: center;
+  font-size: 1.6rem;
+  letter-spacing: 2px;
+  margin: 0 0 var(--space-2);
+}
+
+.settlement-card__reveals {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  margin-bottom: var(--space-2);
+}
+
+.reveal-row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+  border-bottom: 1px dashed var(--color-leather);
+  padding-bottom: 4px;
+}
+
+.reveal-row__name {
+  min-width: 72px;
+  font-weight: bold;
+  font-size: 0.85rem;
+}
+
+.reveal-row__cards {
+  display: flex;
+  gap: 3px;
+}
+
+.reveal-row__hand-name {
+  margin-left: auto;
+  font-size: 0.85rem;
+  color: var(--color-leather);
+}
+
+.settlement-card__pots {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: var(--space-2);
+}
+
+.pot-row {
+  display: flex;
+  gap: var(--space-1);
+  align-items: baseline;
+  font-size: 0.9rem;
+}
+
+.pot-row__label {
+  color: var(--color-leather);
+  min-width: 64px;
+  font-size: 0.8rem;
+}
+
+.pot-row__winners {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.pot-row__winner {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.pot-row__seal {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--color-seal-red);
+  color: var(--color-parchment);
+  font-family: var(--font-display);
+  font-size: 0.7rem;
+  animation: seal-stamp 0.15s ease-out;
+}
+
+.pot-row--refund .pot-row__winners {
+  color: var(--color-leather);
+}
+
+.settlement-card__net {
+  text-align: center;
+  font-size: 2rem;
+  margin: var(--space-2) 0;
+}
+
+.net--positive {
+  color: var(--color-dust-gold);
+}
+
+.net--negative {
+  color: var(--color-seal-red);
+}
+
+.settlement-card__eliminated {
+  background: var(--color-leather-dark);
+  color: var(--color-parchment);
+  border: 1px solid var(--color-parchment);
+  padding: 6px 10px;
+  text-align: center;
+  border-radius: var(--radius-sm);
+  margin-bottom: var(--space-2);
+  font-size: 0.85rem;
+}
+
+.match-over {
+  text-align: center;
+  margin: var(--space-3) 0;
+}
+
+.match-over__seal {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #a8493c 0%, var(--color-seal-red) 55%, #6e2c22 100%);
+  border: 3px solid var(--color-dust-gold);
+  color: var(--color-parchment);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  margin: 0 auto var(--space-1);
+  animation: seal-stamp 0.15s ease-out;
+}
+
+.match-over__text {
+  font-size: 1.2rem;
+}
+
+.match-over__hands {
+  font-size: 0.8rem;
+  color: var(--color-leather);
+  margin-top: 4px;
+}
+
+.settlement-card__actions {
+  display: flex;
+  justify-content: center;
+  gap: var(--space-1);
+  flex-wrap: wrap;
+}

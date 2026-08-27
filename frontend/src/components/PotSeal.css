@@ -1,0 +1,44 @@
+.pot-seal {
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #a8493c 0%, var(--color-seal-red) 55%, #6e2c22 100%);
+  border: 2px solid var(--color-dust-gold);
+  color: var(--color-parchment);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  animation: seal-stamp 0.15s ease-out;
+  box-shadow: none;
+}
+
+.pot-seal--sm {
+  width: 56px;
+  height: 56px;
+}
+
+.pot-seal--md {
+  width: 100px;
+  height: 100px;
+}
+
+.pot-seal--lg {
+  width: 112px;
+  height: 112px;
+}
+
+.pot-seal__label {
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  opacity: 0.85;
+  margin-bottom: 2px;
+}
+
+.pot-seal__amount {
+  font-size: 1.2rem;
+  min-width: 14px;
+}
+
+.pot-seal--lg .pot-seal__amount {
+  font-size: 1.4rem;
+}

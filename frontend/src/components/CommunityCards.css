@@ -1,0 +1,20 @@
+.community {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.community__cards {
+  display: flex;
+  gap: clamp(8px, 0.8vw, 14px);
+}
+
+.community__pot {
+  display: flex;
+  justify-content: center;
+}

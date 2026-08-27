@@ -1,0 +1,23 @@
+.status-screen {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  background: var(--color-parchment);
+}
+
+.status-screen__title {
+  font-size: 2rem;
+  letter-spacing: 2px;
+  color: var(--color-leather-dark);
+}
+
+.status-screen__message {
+  color: var(--color-leather);
+}
+
+.status-screen__message--error {
+  color: var(--color-seal-red);
+}
